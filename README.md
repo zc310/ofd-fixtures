@@ -13,7 +13,7 @@ testdata/
   libofd/        libofd 来源 PDF 样例
   pdfcpu/        pdfcpu 来源 PDF 样例
   standards/     标准文档 PDF 样例
-  suwell/        Suwell 来源 PDF 样例
+  suwell/        数科转换生成的 PDF、图片和文本样例
   tencent/       腾讯 PDF 样例
   apple/         Apple PDF 样例
   google/        Google PDF 样例
@@ -22,6 +22,9 @@ testdata/
 
 新增样例时，优先保留上游文件名和原始内容，并按来源项目归档。请记录样例的上游地址、
 许可和必要的署名信息。仓库根目录的 `LICENSE` 不替代第三方文档自身的许可及署名要求。
+
+`testdata/suwell/` 中的 TXT 文件是对应 OFD 样例经数科软件转换得到的文本；
+其中 `y.txt` 为空，保留该转换结果作为测试样例。
 
 测试样例清单、结构摘要和适用场景见[测试文档索引](docs/testdata/README.md)。
 
