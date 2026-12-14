@@ -10,6 +10,7 @@ testdata/
   ofd-creator/   创建器生成的常规和大页数 OFD 样例
   ofdrw/         与 ofdrw 相关的第三方 OFD 样例
   pdf2ofd/       PDF 转 OFD 的回归样例
+    issues/      按 issue 编号归档的复现样例
   libofd/        libofd 来源 PDF 样例
   pdfcpu/        pdfcpu 来源 PDF 样例
   standards/     标准文档 PDF 样例
